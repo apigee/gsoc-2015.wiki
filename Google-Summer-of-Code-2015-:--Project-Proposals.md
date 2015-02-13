@@ -6,8 +6,8 @@ At Apigee, we love Open Source and working with students! What is GSOC? Every ye
 These ideas were contributed by our developers and our community, they are only meant to be a starting point. If you wish to submit a proposal based on these ideas, you may wish to contact the developers and find out more about the particular suggestion you're looking at.
 
 You can reach out to Apigee to get more details, pls use :
-[apigee-gsoc](https://groups.google.com/forum/#!forum/apigee-gsoc) mailing list.
-[IRC] Server: irc.freenode.net Rooms: #Swagger and #Apigee
+* [apigee-gsoc](https://groups.google.com/forum/#!forum/apigee-gsoc) mailing list.
+* [IRC] Server: irc.freenode.net Rooms: #Swagger and #Apigee
 
 # Project Ideas
 
