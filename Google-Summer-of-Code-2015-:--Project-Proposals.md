@@ -5,6 +5,9 @@ At Apigee, we love Open Source and working with students! What is GSOC? Every ye
 ## Information for Students
 These ideas were contributed by our developers and our community, they are only meant to be a starting point. If you wish to submit a proposal based on these ideas, you may wish to contact the developers and find out more about the particular suggestion you're looking at.
 
-## Project Ideas
+If you need to reach out to Apigee to get more details, pls use [apigee-gsoc](https://groups.google.com/forum/#!forum/apigee-gsoc) mailing list.
 
-Swagger Editor
+# Project Ideas
+
+## [Design Mode for Swagger Editor](https://github.com/swagger-api/swagger-editor)
+Swagger Editor lets you edit API specifications in YAML inside your browser and to preview documentations in real time. Valid Swagger JSON descriptions can then be generated and used with the full Swagger tooling (code generation, documentation, etc). However it currently lacks a design mode so that a user can easily add new path, operation, model, controllers etc.
