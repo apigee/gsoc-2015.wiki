@@ -10,4 +10,4 @@ If you need to reach out to Apigee to get more details, pls use [apigee-gsoc](ht
 # Project Ideas
 
 ## [Design Mode for Swagger Editor](https://github.com/swagger-api/swagger-editor)
-Swagger Editor lets you edit API specifications in YAML inside your browser and to preview documentations in real time. Valid Swagger JSON descriptions can then be generated and used with the full Swagger tooling (code generation, documentation, etc). However it currently lacks a design mode so that a user can easily add new path, operation, model, controllers etc.
+[Swagger Editor](editor.swagger.io) lets you edit API specifications in YAML inside your browser and to preview documentations in real time. Valid Swagger JSON descriptions can then be generated and used with the full Swagger tooling (code generation, documentation, etc). However it currently lacks a design mode so that a user can easily add new path, operation, model, controllers etc.
