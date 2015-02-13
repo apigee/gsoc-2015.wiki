@@ -5,9 +5,14 @@ At Apigee, we love Open Source and working with students! What is GSOC? Every ye
 ## Information for Students
 These ideas were contributed by our developers and our community, they are only meant to be a starting point. If you wish to submit a proposal based on these ideas, you may wish to contact the developers and find out more about the particular suggestion you're looking at.
 
-If you need to reach out to Apigee to get more details, pls use [apigee-gsoc](https://groups.google.com/forum/#!forum/apigee-gsoc) mailing list.
+You can reach out to Apigee to get more details, pls use :
+[apigee-gsoc](https://groups.google.com/forum/#!forum/apigee-gsoc) mailing list.
+[IRC] Server: irc.freenode.net Rooms: #Swagger and #Apigee
 
 # Project Ideas
 
 ## [Designer for Swagger Editor](https://github.com/swagger-api/swagger-editor)
-[Swagger Editor](editor.swagger.io) lets you edit API specifications in YAML inside your browser and to preview documentations in real time. However it currently lacks a design mode so that a user can easily add new path, operation, model, controllers etc. It's one of the most popular feature requests from Swagger community,
+[Swagger Editor](editor.swagger.io) lets you edit Swagger 2.0 API specifications in YAML inside your browser and to preview documentations in real time. However it currently lacks a design mode so that a user can easily add new path, operation, model, controllers etc. It's one of the most popular feature requests from Swagger community. Swagger community includes 10000+ production deployment, 100,000+ downloads per month and 500+ working group members.
+
+## [a127 for Java](https://github.com/apigee-127/a127)
+[Apigee-127](https://github.com/apigee-127/a127-documentation/wiki) is a toolkit for modeling & building rich, enterprise-class APIs in Node.js on your laptop. The focal point of Apigee-127 is the Swagger 2.0 specification for defining and describing an API model. Current implementation is built on node.js and there is a huge demand from 100,000+ Swagger 1.2 users to build the same in Java.
