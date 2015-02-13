@@ -11,7 +11,7 @@ You can reach out to Apigee to get more details, pls use :
 
 # Project Ideas
 
-## [Designer for Swagger Editor](https://github.com/swagger-api/swagger-editor)
+## Designer for [Swagger Editor](https://github.com/swagger-api/swagger-editor)
 [Swagger Editor](editor.swagger.io) lets you edit Swagger 2.0 API specifications in YAML inside your browser and to preview documentations in real time. However it currently lacks a design mode so that a user can easily add new path, operation, model, controllers etc. It's one of the most popular feature requests from Swagger community. Swagger community includes 10000+ production deployment, 100,000+ downloads per month and 500+ working group members.
 
 ## Intelligent code completion for [Swagger Editor](https://github.com/swagger-api/swagger-editor)
