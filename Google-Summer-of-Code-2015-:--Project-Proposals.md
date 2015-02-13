@@ -14,5 +14,12 @@ You can reach out to Apigee to get more details, pls use :
 ## [Designer for Swagger Editor](https://github.com/swagger-api/swagger-editor)
 [Swagger Editor](editor.swagger.io) lets you edit Swagger 2.0 API specifications in YAML inside your browser and to preview documentations in real time. However it currently lacks a design mode so that a user can easily add new path, operation, model, controllers etc. It's one of the most popular feature requests from Swagger community. Swagger community includes 10000+ production deployment, 100,000+ downloads per month and 500+ working group members.
 
+## Intelligent code completion for [Swagger Editor](https://github.com/swagger-api/swagger-editor)
+Swagger Editor offers authoring Swagger specs in a web app. Currently it offers limited code completion but it can be much more intelligent. This will require parsing Swagger syntax tree and using prediction algorithms for making the best suggestions.
+
+## Swagger Test Generator
+A command line tool that gets a Swagger document and makes requests to endpoints and operations that are described in the Swagger document to make sure the backend is conforming to the Swagger document. This can be written in Java, JavaScript or Python.
+
 ## [a127 for Java](https://github.com/apigee-127/a127)
 [Apigee-127](https://github.com/apigee-127/a127-documentation/wiki) is a toolkit for modeling & building rich, enterprise-class APIs in Node.js on your laptop. The focal point of Apigee-127 is the Swagger 2.0 specification for defining and describing an API model. Current implementation is built on node.js and there is a huge demand from 100,000+ Swagger users to build the same in Java.
+
