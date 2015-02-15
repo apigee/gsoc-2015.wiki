@@ -29,9 +29,14 @@ A command line tool that gets a Swagger document and makes requests to endpoints
 Prerequisites: Knowledge of Javascript or Java or Python, Test frameworks like JUnit, Mocha
 Mentor: [Prabhat Jha] (https://github.com/prabhatjha)
 
-## [a127 for Java](https://github.com/apigee-127/a127)
+## a127 for Java
 [Apigee-127](https://github.com/apigee-127/a127-documentation/wiki) is a toolkit for modeling & building rich, enterprise-class APIs in Node.js on your laptop. The focal point of Apigee-127 is the Swagger 2.0 specification for defining and describing an API model. Current implementation is built on node.js and there is a huge demand from 100,000+ Swagger users to build the same in Java.
 
 Prerequisites: Knowledge of Java and JavaEE
 Mentor: [Prabhat Jha] (https://github.com/prabhatjha)
 
+## Blueprint for Apache Usergrid
+[Usergrid](http://usergrid.incubator.apache.org) is a realtime graph database.  Unfortunately, the current data mining toolset for Usergrid is sub par.  REST API's are inefficient for large report sets and a better solution is needed.  [The Blueprint API](https://github.com/tinkerpop/blueprints/wiki) offers such a solution with a rich ecosystem of tools. This will enable Usergrid to be connected to various external systems for reporting and batch loading/querying
+
+Prerequisites: Concurrency and multithread programming, Experience with functional programming and/or Map/Reduce
+Mentor: [Todd Nine](https://github.com/tnine) 
