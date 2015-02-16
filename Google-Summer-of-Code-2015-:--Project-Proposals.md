@@ -38,5 +38,5 @@ A command line tool that gets a Swagger document and makes requests to endpoints
 ## Blueprint for Apache Usergrid
 [Usergrid](http://usergrid.incubator.apache.org) is a realtime graph database.  Unfortunately, the current data mining toolset for Usergrid is sub par.  REST API's are inefficient for large report sets and a better solution is needed.  [The Blueprint API](https://github.com/tinkerpop/blueprints/wiki) offers such a solution with a rich ecosystem of tools. This will enable Usergrid to be connected to various external systems for reporting and batch loading/querying
 
-* Prerequisites: Concurrency and multithread programming, Experience with functional programming and/or Map/Reduce
+* Prerequisites: Java, Concurrency and multithread programming, Experience with functional programming and/or Map/Reduce
 * Mentor: [Todd Nine](https://github.com/tnine) 
