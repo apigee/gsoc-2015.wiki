@@ -29,8 +29,8 @@ A command line tool that gets a Swagger document and makes requests to endpoints
 * Prerequisites: Knowledge of Javascript or Java or Python, Test frameworks like JUnit, Mocha
 * Mentor: [Prabhat Jha] (https://github.com/prabhatjha)
 
-## a127 for Java
-[Apigee-127](https://github.com/apigee-127/a127-documentation/wiki) is a toolkit for modeling & building rich, enterprise-class APIs in Node.js on your laptop. The focal point of Apigee-127 is the Swagger 2.0 specification for defining and describing an API model. Current implementation is built on node.js and there is a huge demand from 100,000+ Swagger users to build the same in Java.
+## Swagger-Tools for Java
+[a127](https://github.com/apigee-127/a127-documentation/wiki) is a node based toolkit for modeling & building rich, enterprise-class APIs in Node.js on your laptop. The focal point of a127 is to use Swagger 2.0 specification for defining and describing an API model. Current implementation is built on node.js and there is a huge demand from 100,000+ Swagger users to build the same in Java.
 
 * Prerequisites: Knowledge of Java and JavaEE
 * Mentor: [Prabhat Jha] (https://github.com/prabhatjha)
