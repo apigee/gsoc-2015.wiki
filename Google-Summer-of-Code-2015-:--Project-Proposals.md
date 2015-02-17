@@ -23,7 +23,7 @@ Swagger Editor offers authoring Swagger specs in a web app. Currently it offers 
 * Prerequisites: Knowledge of Javascript, HTML5, CSS3 and preferably frameworks like Angular.js/Bootstrap/Backbone
 * Mentor: [Mohsen Azimi] (https://github.com/mohsen1)
 
-## Swagger Test Generator
+## Swagger Implementation Validator
 A command line tool that gets a Swagger document and makes requests to endpoints and operations that are described in the Swagger document to make sure the backend is conforming to the Swagger document. This can be written in Java, JavaScript or Python.
 
 * Prerequisites: Knowledge of Javascript or Java or Python, Test frameworks like JUnit, Mocha
